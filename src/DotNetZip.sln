@@ -124,6 +124,46 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTestProgressMonitor", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ionic.TestCommon", "TestCommon\Ionic.TestCommon.csproj", "{C7B0BA90-05BC-4D7F-A7D7-E1D69FC803D1}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docs", "Docs", "{7A2DDF0F-D4BF-4E44-8475-5D64E4819845}"
+	ProjectSection(SolutionItems) = preProject
+		..\docs\ReadMe.md = ..\docs\ReadMe.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Code Examples", "Code Examples", "{5B47C695-293A-4DFF-90A0-89126C95A90C}"
+	ProjectSection(SolutionItems) = preProject
+		..\docs\Code Examples\ASPNET-Csharp.md = ..\docs\Code Examples\ASPNET-Csharp.md
+		..\docs\Code Examples\ASPNET-VB.md = ..\docs\Code Examples\ASPNET-VB.md
+		..\docs\Code Examples\Code Examples.md = ..\docs\Code Examples\Code Examples.md
+		..\docs\Code Examples\COM.md = ..\docs\Code Examples\COM.md
+		..\docs\Code Examples\Cpp.md = ..\docs\Code Examples\Cpp.md
+		..\docs\Code Examples\Csharp.md = ..\docs\Code Examples\Csharp.md
+		..\docs\Code Examples\Powershell.md = ..\docs\Code Examples\Powershell.md
+		..\docs\Code Examples\VB.md = ..\docs\Code Examples\VB.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tools and Utilities", "Tools and Utilities", "{5AF7CEBF-E4ED-4325-9881-FDB39699EF16}"
+	ProjectSection(SolutionItems) = preProject
+		..\docs\Tools and Utilities\BZip2GZip.md = ..\docs\Tools and Utilities\BZip2GZip.md
+		..\docs\Tools and Utilities\CmdLine.md = ..\docs\Tools and Utilities\CmdLine.md
+		..\docs\Tools and Utilities\GUI.md = ..\docs\Tools and Utilities\GUI.md
+		..\docs\Tools and Utilities\Tools and Utilities.md = ..\docs\Tools and Utilities\Tools and Utilities.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Introduction", "Introduction", "{54C59EA6-E32F-48CD-88EC-DAD881A45913}"
+	ProjectSection(SolutionItems) = preProject
+		..\docs\Introduction\About.md = ..\docs\Introduction\About.md
+		..\docs\Introduction\GettingStarted.md = ..\docs\Introduction\GettingStarted.md
+		..\docs\Introduction\Introduction.md = ..\docs\Introduction\Introduction.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Zip Tools", "Zip Tools", "{A9EFEF10-9D17-4BD4-91B6-363E9BDABC64}"
+	ProjectSection(SolutionItems) = preProject
+		..\docs\Zip Tools\BZip2GZip.md = ..\docs\Zip Tools\BZip2GZip.md
+		..\docs\Zip Tools\CmdLine.md = ..\docs\Zip Tools\CmdLine.md
+		..\docs\Zip Tools\GUI.md = ..\docs\Zip Tools\GUI.md
+		..\docs\Zip Tools\Zip Tools.md = ..\docs\Zip Tools\Zip Tools.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -696,6 +736,10 @@ Global
 		{0C18B915-D963-92AC-6B20-49CB52598A7F} = {042E9D27-3444-40C7-9296-EA2037F6758C}
 		{67455C02-9D42-9C6F-498C-CD9827F73ECF} = {042E9D27-3444-40C7-9296-EA2037F6758C}
 		{C7B0BA90-05BC-4D7F-A7D7-E1D69FC803D1} = {042E9D27-3444-40C7-9296-EA2037F6758C}
+		{5B47C695-293A-4DFF-90A0-89126C95A90C} = {7A2DDF0F-D4BF-4E44-8475-5D64E4819845}
+		{5AF7CEBF-E4ED-4325-9881-FDB39699EF16} = {7A2DDF0F-D4BF-4E44-8475-5D64E4819845}
+		{54C59EA6-E32F-48CD-88EC-DAD881A45913} = {7A2DDF0F-D4BF-4E44-8475-5D64E4819845}
+		{A9EFEF10-9D17-4BD4-91B6-363E9BDABC64} = {7A2DDF0F-D4BF-4E44-8475-5D64E4819845}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6C3B477A-4BA3-4067-BDE0-0B28496004B7}
