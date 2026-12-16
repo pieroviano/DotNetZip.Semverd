@@ -4,7 +4,7 @@ This page describes how to get started using DotNetZip.
 
 ## Which download to choose?
 
-DotNetZip is free to use. You just need to download it and start using it. Different [downloads of DotNetZip are available](http://dotnetzip.codeplex.com/Release/ProjectReleases.aspx). Which one you choose depends on what you want to do.
+DotNetZip is free to use. You just need to download it and start using it. Different [downloads of DotNetZip are available](https://www.nuget.org/packages/Net4x.DotNetZip/). Which one you choose depends on what you want to do.
 
 | If your goal is... | Download this... | which contains... |
 | --- | --- | --- |
