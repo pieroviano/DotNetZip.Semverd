@@ -10,6 +10,7 @@
         <TargetFrameworks>net35;net40;netstandard2.0</TargetFrameworks>
         <Version>$(VersionPrefix).$(VersionSuffix)</Version>
         <PackageId>Net4x.$(AssemblyName)</PackageId>
+        <PackageProjectUrl>https://pieroviano.github.io/DotNetZip.Semverd/</PackageProjectUrl>
         <DefineConstants>$(DefineConstants);AESCRYPTO;BZIP</DefineConstants>
         <GenerateDocumentationFile>True</GenerateDocumentationFile>
         <DocumentationFile></DocumentationFile>
