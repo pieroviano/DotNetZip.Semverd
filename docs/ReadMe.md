@@ -1,5 +1,9 @@
 # DotNetZip Documentation
 
+Dino Chiesa is the original author of DotNetZip. The [`Net4x.DotNetZip`](https://www.nuget.org/packages/Net4x.DotNetZip/) NuGet
+package is made by Piero Viano, from the sources at
+[github.com/pieroviano/DotNetZip.Semverd](https://github.com/pieroviano/DotNetZip.Semverd).
+
 ## [Introduction](Introduction/Introduction.md)
 
 - [About DotNetZip](Introduction/About.md)

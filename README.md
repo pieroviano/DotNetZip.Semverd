@@ -2,6 +2,10 @@
 
 A maintained build of **DotNetZip**, Dino Chiesa's zip, zlib, gzip and bzip2 library for .NET.
 
+Dino Chiesa is the original author of DotNetZip. The [`Net4x.DotNetZip`](https://www.nuget.org/packages/Net4x.DotNetZip/) NuGet
+package is made by Piero Viano, from the sources at
+[github.com/pieroviano/DotNetZip.Semverd](https://github.com/pieroviano/DotNetZip.Semverd).
+
 The library reads and writes zip archives — including Zip64, AES encryption, split
 archives and self-extracting executables — and also ships the compression codecs it is
 built on (`Ionic.Zlib`, `Ionic.BZip2`) as usable stream classes in their own right.

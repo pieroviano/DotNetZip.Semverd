@@ -186,7 +186,7 @@ End Sub
       <h3> <span id="Title" runat="server" />Zip Files from ASP.NET </h3>
 
       <p>This page uses the .NET Zip library (see <a
-      href="http://DotNetZip.codeplex.com">http://DotNetZip.codeplex.com/</a>)
+      href="https://github.com/pieroviano/DotNetZip.Semverd">https://github.com/pieroviano/DotNetZip.Semverd</a>)
       to dynamically create a zip archive, and then download it to the
       browser through Response.OutputStream.  This page is implemented
       in VB.NET.</p>

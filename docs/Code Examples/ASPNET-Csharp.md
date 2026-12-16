@@ -165,7 +165,7 @@ public void btnGo_Click (Object sender, EventArgs e)
       <h3> <span id="Title" runat="server" />Zip Files from ASP.NET </h3>
 
       <p>This page uses the .NET Zip library
-      (see <a href="http://www.codeplex/com/DotNetZip">http://www.codeplex/com/DotNetZip</a>)
+      (see <a href="https://github.com/pieroviano/DotNetZip.Semverd">https://github.com/pieroviano/DotNetZip.Semverd</a>)
        to dynamically create a zip archive, and then download it to the browser through Response.OutputStream</p>
 
       <span class="SampleTitle"><b>Check the boxes to select the files, then click the button to zip them up.</b></span>

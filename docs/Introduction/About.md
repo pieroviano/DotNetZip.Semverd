@@ -1,5 +1,7 @@
 # DotNetZip - Zip file manipulation in .NET languages
 
+Dino Chiesa is the original author of DotNetZip. The [`Net4x.DotNetZip`](https://www.nuget.org/packages/Net4x.DotNetZip/) NuGet package is made by Piero Viano, from the sources at [github.com/pieroviano/DotNetZip.Semverd](https://github.com/pieroviano/DotNetZip.Semverd). This page is adapted from the original help file, where "I" refers to Dino Chiesa.
+
 DotNetZip is a small, easy-to-use class library for manipulating .zip files. It can enable .NET applications written in VB.NET, C#, or any .NET language, to easily create, read, and update zip files. Zip Compression is easy with DotNetZip. The DotNetZip project also includes a library for performing ZLIB, Deflate, or GZIP compression and decompression, a library for BZip2 compression and decompression, a GUI ZIP tool, and a few command line tools.
 
 DotNetZip works on Windows-powered PCs with the full .NET Framework. Create and read zip files in VB, C#, or any .NET language. The library can also be used from COM enironments, like PHP, Classivc ASP, or VBSCript. DotNetZip supports these scenarios:
@@ -36,7 +38,7 @@ If you find DotNetZip useful, consider donating. I am now [accepting donations](
   }
 ```
 
-Tons more examples on [Codeplex](http://dotnetzip.codeplex.com/wikipage?title=Examples), and later in this helpfile.
+Tons more examples on [GitHub](https://github.com/pieroviano/DotNetZip.Semverd/tree/master/src/Examples), and later in this helpfile.
 
 ## Frequently Asked Questions
 

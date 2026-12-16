@@ -3,6 +3,10 @@
 Zip, zlib, gzip and bzip2 for .NET — Dino Chiesa's DotNetZip library, maintained and
 repackaged.
 
+Dino Chiesa is the original author of DotNetZip. The [`Net4x.DotNetZip`](https://www.nuget.org/packages/Net4x.DotNetZip/) NuGet
+package is made by Piero Viano, from the sources at
+[github.com/pieroviano/DotNetZip.Semverd](https://github.com/pieroviano/DotNetZip.Semverd).
+
 Create and read zip archives with a small, direct API: no streams to wire together for the
 common cases, no temp files to manage. Zip64, AES encryption, split archives, Unicode entry
 names and self-extracting executables are all supported.
@@ -119,5 +123,6 @@ netstandard2.0.
 ## License
 
 Microsoft Public License (Ms-PL) for DotNetZip's own code, plus the terms of the projects
-it derives from — zlib, jzlib, Apache Commons Compress and the LZMA SDK. See the `LICENSE`
-and `NOTICE` files in the repository.
+it derives from — zlib, jzlib, Apache Commons Compress and the LZMA SDK. See the
+[LICENSE](https://github.com/pieroviano/DotNetZip.Semverd/blob/master/LICENSE) and [NOTICE](https://github.com/pieroviano/DotNetZip.Semverd/blob/master/NOTICE) files in the
+repository.
